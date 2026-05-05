@@ -1,0 +1,164 @@
+[
+  {
+    "ticker": "NVDA",
+    "bull_score": 59.2,
+    "signal_label": "BULLISH",
+    "mention_count": 5,
+    "platforms": [
+      "X",
+      "Instagram",
+      "Threads"
+    ],
+    "sentiment": "bullish",
+    "sentiment_score": 0.205,
+    "avg_engagement": 33500.0,
+    "signals": [
+      "High mention volume (5 posts)",
+      "Positive social sentiment",
+      "High avg engagement (33,500)",
+      "Mentioned on 3 platforms: X, Instagram, Threads"
+    ],
+    "warnings": [
+      "Could not fetch price data"
+    ],
+    "price": {
+      "error": "argument of type 'NoneType' is not iterable"
+    }
+  },
+  {
+    "ticker": "AMD",
+    "bull_score": 55.0,
+    "signal_label": "BULLISH",
+    "mention_count": 3,
+    "platforms": [
+      "X",
+      "Instagram",
+      "Threads"
+    ],
+    "sentiment": "bullish",
+    "sentiment_score": 0.267,
+    "avg_engagement": 18666.7,
+    "signals": [
+      "Positive social sentiment",
+      "High avg engagement (18,666)",
+      "Mentioned on 3 platforms: X, Instagram, Threads"
+    ],
+    "warnings": [
+      "Could not fetch price data"
+    ],
+    "price": {
+      "error": "'Response' object has no attribute 'get'"
+    }
+  },
+  {
+    "ticker": "COIN",
+    "bull_score": 41.3,
+    "signal_label": "WATCH",
+    "mention_count": 1,
+    "platforms": [
+      "X"
+    ],
+    "sentiment": "bullish",
+    "sentiment_score": 1.0,
+    "avg_engagement": 9100.0,
+    "signals": [
+      "Positive social sentiment"
+    ],
+    "warnings": [
+      "Could not fetch price data"
+    ],
+    "price": {
+      "error": "'Response' object has no attribute 'get'"
+    }
+  },
+  {
+    "ticker": "TSLA",
+    "bull_score": 40.8,
+    "signal_label": "WATCH",
+    "mention_count": 3,
+    "platforms": [
+      "X",
+      "Threads"
+    ],
+    "sentiment": "neutral",
+    "sentiment_score": 0.142,
+    "avg_engagement": 32760.0,
+    "signals": [
+      "High avg engagement (32,760)",
+      "Mentioned on 2 platforms: X, Threads"
+    ],
+    "warnings": [
+      "Could not fetch price data"
+    ],
+    "price": {
+      "error": "argument of type 'NoneType' is not iterable"
+    }
+  },
+  {
+    "ticker": "PLTR",
+    "bull_score": 37.5,
+    "signal_label": "WATCH",
+    "mention_count": 2,
+    "platforms": [
+      "X",
+      "Instagram"
+    ],
+    "sentiment": "neutral",
+    "sentiment_score": 0.144,
+    "avg_engagement": 16895.0,
+    "signals": [
+      "High avg engagement (16,895)",
+      "Mentioned on 2 platforms: X, Instagram"
+    ],
+    "warnings": [
+      "Could not fetch price data"
+    ],
+    "price": {
+      "error": "'Response' object has no attribute 'get'"
+    }
+  },
+  {
+    "ticker": "HOOD",
+    "bull_score": 37.3,
+    "signal_label": "WATCH",
+    "mention_count": 2,
+    "platforms": [
+      "X",
+      "Threads"
+    ],
+    "sentiment": "neutral",
+    "sentiment_score": 0.108,
+    "avg_engagement": 14110.0,
+    "signals": [
+      "High avg engagement (14,110)",
+      "Mentioned on 2 platforms: X, Threads"
+    ],
+    "warnings": [
+      "Could not fetch price data"
+    ],
+    "price": {
+      "error": "'Response' object has no attribute 'get'"
+    }
+  },
+  {
+    "ticker": "GME",
+    "bull_score": 31.1,
+    "signal_label": "WEAK / AVOID",
+    "mention_count": 1,
+    "platforms": [
+      "X"
+    ],
+    "sentiment": "neutral",
+    "sentiment_score": 0.144,
+    "avg_engagement": 32100.0,
+    "signals": [
+      "High avg engagement (32,100)"
+    ],
+    "warnings": [
+      "Could not fetch price data"
+    ],
+    "price": {
+      "error": "'Response' object has no attribute 'get'"
+    }
+  }
+]

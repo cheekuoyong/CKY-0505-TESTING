@@ -1,0 +1,277 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Stock Screening — Social Buzz Report</title>
+<style>
+  body { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif; background: #0d1117; color: #c9d1d9; margin: 0; padding: 24px; }
+  h1 { color: #58a6ff; margin-bottom: 4px; }
+  .meta { color: #6e7681; font-size: 0.9em; margin-bottom: 24px; }
+  h2 { color: #e6b450; border-bottom: 1px solid #21262d; padding-bottom: 6px; margin-top: 32px; }
+  table { border-collapse: collapse; width: 100%; font-size: 0.9em; }
+  th { background: #161b22; color: #8b949e; padding: 8px 10px; text-align: left; position: sticky; top: 0; }
+  td { padding: 7px 10px; border-bottom: 1px solid #21262d; }
+  tr:hover { background: #161b22; }
+  .ticker { font-weight: bold; font-size: 1.05em; letter-spacing: 0.05em; }
+  .badge { padding: 3px 10px; border-radius: 12px; font-weight: bold; font-size: 0.95em; }
+  .strong { color: #3fb950; }  .strong.badge { background: #0f3d1a; }
+  .bullish { color: #79c0ff; }  .bullish.badge { background: #0c2d6b; }
+  .watch { color: #e6b450; }   .watch.badge { background: #3d2e00; }
+  .weak { color: #f85149; }    .weak.badge { background: #3d0000; }
+  .up { color: #3fb950; } .down { color: #f85149; }
+  .signals { font-size: 0.8em; color: #8b949e; }
+  .warn { color: #e6b450; }
+  .plat-badge { background: #21262d; padding: 2px 7px; border-radius: 10px; font-size: 0.8em; }
+  .acct { color: #58a6ff; }
+  .card { background: #161b22; border: 1px solid #30363d; border-radius: 10px; padding: 16px; margin: 12px 0; border-left: 4px solid; }
+  .card.strong { border-left-color: #3fb950; }
+  .card.bullish { border-left-color: #79c0ff; }
+  .card.watch { border-left-color: #e6b450; }
+  .card.weak { border-left-color: #f85149; }
+  .card-header { display: flex; align-items: center; gap: 12px; margin-bottom: 10px; }
+  .card-ticker { font-size: 1.4em; font-weight: bold; }
+  .card-score { font-size: 1em; }
+  .card-label { font-size: 0.85em; font-weight: bold; }
+  .price-row { display: flex; gap: 18px; font-size: 0.9em; margin: 6px 0 10px; background: #0d1117; padding: 8px 12px; border-radius: 6px; }
+  .post-snip { background: #0d1117; border-radius: 6px; padding: 10px; margin-top: 10px; font-size: 0.88em; }
+  .post-snip a { color: #58a6ff; }
+  .post-snip p { margin: 4px 0; color: #8b949e; }
+  ul { margin: 4px 0; padding-left: 18px; }
+  li { font-size: 0.88em; margin: 2px 0; }
+  .sig-ok { color: #3fb950; }
+  .sig-warn { color: #e6b450; }
+</style>
+</head>
+<body>
+<h1>Stock Screening Dashboard</h1>
+<p class="meta">Social Buzz + Market Data · Generated: 2026-05-05 16:12 · 7 tickers screened</p>
+
+<h2>Screening Results</h2>
+<table>
+  <tr>
+    <th>#</th><th>Ticker</th><th>Bull Score</th><th>Signal</th>
+    <th>Mentions</th><th>Platforms</th><th>Sentiment</th>
+    <th>Price</th><th>1W %</th><th>Vol Ratio</th><th>RSI</th><th>Key Signals</th>
+  </tr>
+  
+            <tr>
+                <td>1</td>
+                <td class="ticker">NVDA</td>
+                <td><span class="badge bullish">59.2</span></td>
+                <td class="bullish">BULLISH</td>
+                <td>5</td>
+                <td>Instagram, Threads, X</td>
+                <td class="up">bullish</td>
+                <td>—</td>
+                <td class="down">—</td>
+                <td>—</td>
+                <td>—</td>
+                <td class="signals">High mention volume (5 posts) | Positive social sentiment | High avg engagement (33,500) | Mentioned on 3 platforms: X, Instagram, Threads<br><span class='warn'>⚠ Could not fetch price data</span></td>
+            </tr>
+            <tr>
+                <td>2</td>
+                <td class="ticker">AMD</td>
+                <td><span class="badge bullish">55.0</span></td>
+                <td class="bullish">BULLISH</td>
+                <td>3</td>
+                <td>Instagram, Threads, X</td>
+                <td class="up">bullish</td>
+                <td>—</td>
+                <td class="down">—</td>
+                <td>—</td>
+                <td>—</td>
+                <td class="signals">Positive social sentiment | High avg engagement (18,666) | Mentioned on 3 platforms: X, Instagram, Threads<br><span class='warn'>⚠ Could not fetch price data</span></td>
+            </tr>
+            <tr>
+                <td>3</td>
+                <td class="ticker">COIN</td>
+                <td><span class="badge watch">41.3</span></td>
+                <td class="watch">WATCH</td>
+                <td>1</td>
+                <td>X</td>
+                <td class="up">bullish</td>
+                <td>—</td>
+                <td class="down">—</td>
+                <td>—</td>
+                <td>—</td>
+                <td class="signals">Positive social sentiment<br><span class='warn'>⚠ Could not fetch price data</span></td>
+            </tr>
+            <tr>
+                <td>4</td>
+                <td class="ticker">TSLA</td>
+                <td><span class="badge watch">40.8</span></td>
+                <td class="watch">WATCH</td>
+                <td>3</td>
+                <td>Threads, X</td>
+                <td class="">neutral</td>
+                <td>—</td>
+                <td class="down">—</td>
+                <td>—</td>
+                <td>—</td>
+                <td class="signals">High avg engagement (32,760) | Mentioned on 2 platforms: X, Threads<br><span class='warn'>⚠ Could not fetch price data</span></td>
+            </tr>
+            <tr>
+                <td>5</td>
+                <td class="ticker">PLTR</td>
+                <td><span class="badge watch">37.5</span></td>
+                <td class="watch">WATCH</td>
+                <td>2</td>
+                <td>Instagram, X</td>
+                <td class="">neutral</td>
+                <td>—</td>
+                <td class="down">—</td>
+                <td>—</td>
+                <td>—</td>
+                <td class="signals">High avg engagement (16,895) | Mentioned on 2 platforms: X, Instagram<br><span class='warn'>⚠ Could not fetch price data</span></td>
+            </tr>
+            <tr>
+                <td>6</td>
+                <td class="ticker">HOOD</td>
+                <td><span class="badge watch">37.3</span></td>
+                <td class="watch">WATCH</td>
+                <td>2</td>
+                <td>Threads, X</td>
+                <td class="">neutral</td>
+                <td>—</td>
+                <td class="down">—</td>
+                <td>—</td>
+                <td>—</td>
+                <td class="signals">High avg engagement (14,110) | Mentioned on 2 platforms: X, Threads<br><span class='warn'>⚠ Could not fetch price data</span></td>
+            </tr>
+            <tr>
+                <td>7</td>
+                <td class="ticker">GME</td>
+                <td><span class="badge weak">31.1</span></td>
+                <td class="weak">WEAK / AVOID</td>
+                <td>1</td>
+                <td>X</td>
+                <td class="">neutral</td>
+                <td>—</td>
+                <td class="down">—</td>
+                <td>—</td>
+                <td>—</td>
+                <td class="signals">High avg engagement (32,100)<br><span class='warn'>⚠ Could not fetch price data</span></td>
+            </tr>
+</table>
+
+<h2>Top Candidates</h2>
+
+            <div class="card bullish">
+                <div class="card-header">
+                    <span class="card-ticker">NVDA</span>
+                    <span class="card-score badge bullish">59.2/100</span>
+                    <span class="card-label bullish">BULLISH</span>
+                </div>
+                
+                <ul><li class='sig-ok'>✔ High mention volume (5 posts)</li><li class='sig-ok'>✔ Positive social sentiment</li><li class='sig-ok'>✔ High avg engagement (33,500)</li><li class='sig-ok'>✔ Mentioned on 3 platforms: X, Instagram, Threads</li><li class='sig-warn'>⚠ Could not fetch price data</li></ul>
+                
+                <div class="post-snip">
+                    <span class="plat-badge">X</span>
+                    <span class="acct">@elonmusk</span> · Engagement: <strong>52,700</strong><br>
+                    <p>Nvidia's dominance in AI training chips is real. $NVDA is the shovel seller in a gold rush and Jensen knows it.</p>
+                    <a href="https://x.com/elonmusk/status/x6" target="_blank">View post →</a>
+                </div>
+            </div>
+            <div class="card bullish">
+                <div class="card-header">
+                    <span class="card-ticker">AMD</span>
+                    <span class="card-score badge bullish">55.0/100</span>
+                    <span class="card-label bullish">BULLISH</span>
+                </div>
+                
+                <ul><li class='sig-ok'>✔ Positive social sentiment</li><li class='sig-ok'>✔ High avg engagement (18,666)</li><li class='sig-ok'>✔ Mentioned on 3 platforms: X, Instagram, Threads</li><li class='sig-warn'>⚠ Could not fetch price data</li></ul>
+                
+                <div class="post-snip">
+                    <span class="plat-badge">Instagram</span>
+                    <span class="acct">@stockmarketmoolah</span> · Engagement: <strong>34,000</strong><br>
+                    <p>AMD vs NVDA — which semiconductor stock wins the next 12 months? Drop your pick below 👇
+#AMD #NVDA #Semiconductors #StockPick</p>
+                    <a href="https://www.instagram.com/p/ig3/" target="_blank">View post →</a>
+                </div>
+            </div>
+            <div class="card watch">
+                <div class="card-header">
+                    <span class="card-ticker">COIN</span>
+                    <span class="card-score badge watch">41.3/100</span>
+                    <span class="card-label watch">WATCH</span>
+                </div>
+                
+                <ul><li class='sig-ok'>✔ Positive social sentiment</li><li class='sig-warn'>⚠ Could not fetch price data</li></ul>
+                
+                <div class="post-snip">
+                    <span class="plat-badge">X</span>
+                    <span class="acct">@jimcramer</span> · Engagement: <strong>9,100</strong><br>
+                    <p>I'm telling you $COIN is a buy here. Crypto regulation clarity is coming and Coinbase is best positioned. Don't sleep on it. #Crypto #COIN</p>
+                    <a href="https://x.com/jimcramer/status/x7" target="_blank">View post →</a>
+                </div>
+            </div>
+            <div class="card watch">
+                <div class="card-header">
+                    <span class="card-ticker">TSLA</span>
+                    <span class="card-score badge watch">40.8/100</span>
+                    <span class="card-label watch">WATCH</span>
+                </div>
+                
+                <ul><li class='sig-ok'>✔ High avg engagement (32,760)</li><li class='sig-ok'>✔ Mentioned on 2 platforms: X, Threads</li><li class='sig-warn'>⚠ Could not fetch price data</li></ul>
+                
+                <div class="post-snip">
+                    <span class="plat-badge">X</span>
+                    <span class="acct">@elonmusk</span> · Engagement: <strong>72,900</strong><br>
+                    <p>Tesla energy division is massively undervalued by the market. Wait until you see Q3 Megapack numbers. $TSLA</p>
+                    <a href="https://x.com/elonmusk/status/x5" target="_blank">View post →</a>
+                </div>
+            </div>
+            <div class="card watch">
+                <div class="card-header">
+                    <span class="card-ticker">PLTR</span>
+                    <span class="card-score badge watch">37.5/100</span>
+                    <span class="card-label watch">WATCH</span>
+                </div>
+                
+                <ul><li class='sig-ok'>✔ High avg engagement (16,895)</li><li class='sig-ok'>✔ Mentioned on 2 platforms: X, Instagram</li><li class='sig-warn'>⚠ Could not fetch price data</li></ul>
+                
+                <div class="post-snip">
+                    <span class="plat-badge">Instagram</span>
+                    <span class="acct">@stockmarketmoolah</span> · Engagement: <strong>19,590</strong><br>
+                    <p>Palantir ($PLTR) just landed ANOTHER government contract. The AI data platform play is real. This is still early innings 🎯
+#PLTR #Palantir #GrowthStocks #AI</p>
+                    <a href="https://www.instagram.com/p/ig2/" target="_blank">View post →</a>
+                </div>
+            </div>
+            <div class="card watch">
+                <div class="card-header">
+                    <span class="card-ticker">HOOD</span>
+                    <span class="card-score badge watch">37.3/100</span>
+                    <span class="card-label watch">WATCH</span>
+                </div>
+                
+                <ul><li class='sig-ok'>✔ High avg engagement (14,110)</li><li class='sig-ok'>✔ Mentioned on 2 platforms: X, Threads</li><li class='sig-warn'>⚠ Could not fetch price data</li></ul>
+                
+                <div class="post-snip">
+                    <span class="plat-badge">X</span>
+                    <span class="acct">@wallstreetbets</span> · Engagement: <strong>23,600</strong><br>
+                    <p>$HOOD to the moon 🚀🚀 Robinhood options revenue is PRINTING. Retail trading is BACK. This thing goes to $30 easy. YOLO calls loaded. #HOOD #WSB</p>
+                    <a href="https://x.com/wallstreetbets/status/x8" target="_blank">View post →</a>
+                </div>
+            </div>
+            <div class="card weak">
+                <div class="card-header">
+                    <span class="card-ticker">GME</span>
+                    <span class="card-score badge weak">31.1/100</span>
+                    <span class="card-label weak">WEAK / AVOID</span>
+                </div>
+                
+                <ul><li class='sig-ok'>✔ High avg engagement (32,100)</li><li class='sig-warn'>⚠ Could not fetch price data</li></ul>
+                
+                <div class="post-snip">
+                    <span class="plat-badge">X</span>
+                    <span class="acct">@wallstreetbets</span> · Engagement: <strong>32,100</strong><br>
+                    <p>$GME is coiling for another squeeze. Short interest still elevated, float is tiny. Apes strong together 🦍 #GME #ShortSqueeze</p>
+                    <a href="https://x.com/wallstreetbets/status/x9" target="_blank">View post →</a>
+                </div>
+            </div>
+
+<p class="meta">⚠ This is for informational purposes only. Not financial advice. Always do your own research (DYOR).</p>
+</body>
+</html>

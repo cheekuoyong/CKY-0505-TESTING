@@ -1,16 +1,42 @@
 # Social Media Tracker Configuration
 # Fill in the accounts you want to track and your API credentials
 
+# ── Accounts to track ────────────────────────────────────────────────────────
+# For stock screening, follow finance influencers and trading communities.
+# For general tracking, use any public accounts.
 accounts:
   x:  # Twitter/X handles (without @)
     - elonmusk
-    - OpenAI
+    - chamath
+    - jimcramer
+    - unusual_whales
+    - wallstreetbets
   instagram:  # Instagram usernames
-    - natgeo
-    - nasa
-  threads:  # Threads usernames (usually same as Instagram)
+    - therealinvestorguy
+    - stockmarketmoolah
+  threads:  # Threads usernames
     - zuck
     - mosseri
+
+# ── Stock Screening Settings ─────────────────────────────────────────────────
+stock_screening:
+  enabled: true
+  fetch_prices: true          # Pull live price data from Yahoo Finance
+  price_history_days: 30      # Days of price history for momentum signals
+  min_mentions: 1             # Min mentions to include in screen
+  min_bull_score: 0           # Only show tickers above this score (0 = all)
+  # Tickers to always include in price fetch even if not mentioned:
+  watchlist:
+    - NVDA
+    - TSLA
+    - AAPL
+    - MSFT
+    - AMZN
+    - META
+    - PLTR
+    - AMD
+    - COIN
+    - HOOD
 
 api_keys:
   x:

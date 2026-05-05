@@ -1,14 +1,17 @@
 #!/usr/bin/env python3
 """
-Social Media Tracker
+Social Media Tracker + Stock Screener
 Tracks X, Instagram, and Threads accounts, combines data, and analyzes insights.
+With --screen mode, extracts stock tickers from posts and scores them for bull-run potential.
 
 Usage:
-    python main.py                        # Run with config.yaml defaults
+    python main.py                        # General analysis
+    python main.py --screen               # Stock screening mode
     python main.py --platforms x ig       # Only X and Instagram
-    python main.py --accounts @nasa @ESA  # Override accounts for all platforms
-    python main.py --schedule             # Run on a recurring schedule
+    python main.py --accounts @chamath @unusual_whales
+    python main.py --schedule             # Recurring schedule
     python main.py --report-only          # Analyze last saved data (no new fetch)
+    python main.py --screen --no-prices   # Stock screen without live price data
 """
 
 import argparse
@@ -24,8 +27,8 @@ load_dotenv()
 sys.path.insert(0, str(Path(__file__).parent))
 
 from trackers import XTracker, InstagramTracker, ThreadsTracker
-from analyzer import DataCombiner, InsightEngine
-from utils import Reporter, load_config
+from analyzer import DataCombiner, InsightEngine, StockScreener
+from utils import Reporter, StockReporter, load_config
 
 
 def parse_args():
@@ -40,6 +43,10 @@ def parse_args():
     p.add_argument("--report-only", action="store_true", help="Skip fetch, analyze cached data")
     p.add_argument("--no-html", action="store_true", help="Skip HTML report generation")
     p.add_argument("--output-dir", default=None, help="Override report output directory")
+    p.add_argument("--screen", action="store_true",
+                   help="Stock screening mode: extract tickers, score bull-run potential")
+    p.add_argument("--no-prices", action="store_true",
+                   help="Skip live price fetch in stock screening mode")
     return p.parse_args()
 
 
@@ -135,6 +142,39 @@ def run_analysis(config: dict, args):
             print(f"Raw data saved to: {saved}")
 
     print(f"\nAnalyzing {len(posts)} posts across platforms...")
+
+    # ── Stock screening mode ──────────────────────────────────────────────────
+    if getattr(args, "screen", False):
+        sc_config = config.get("stock_screening", {})
+        fetch_prices = sc_config.get("fetch_prices", True) and not getattr(args, "no_prices", False)
+        price_days = sc_config.get("price_history_days", 30)
+        min_bull = sc_config.get("min_bull_score", 0)
+
+        print("Running stock screening...")
+        if fetch_prices:
+            print("Fetching live price data from Yahoo Finance...")
+
+        screener = StockScreener(posts, fetch_prices=fetch_prices, price_days=price_days)
+        signals = screener.screen()
+
+        if min_bull > 0:
+            signals = [s for s in signals if s.bull_score >= min_bull]
+
+        if not signals:
+            print("No stock tickers found in the fetched posts.")
+            return
+
+        stock_reporter = StockReporter(output_dir=output_dir)
+        stock_reporter.print_screening(signals)
+
+        json_path = stock_reporter.save_json(signals)
+        print(f"\nJSON report: {json_path}")
+        if not args.no_html:
+            html_path = stock_reporter.save_html(signals)
+            print(f"HTML report: {html_path}")
+        return
+
+    # ── General analysis mode ─────────────────────────────────────────────────
     engine = InsightEngine(posts)
     report = engine.full_report()
 
