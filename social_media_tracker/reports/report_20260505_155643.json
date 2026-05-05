@@ -1,0 +1,455 @@
+{
+  "generated_at": "2026-05-05T15:56:43.430008",
+  "total_posts_analyzed": 11,
+  "platform_summary": {
+    "X": {
+      "post_count": 4,
+      "total_likes": 121300,
+      "total_comments": 8200,
+      "total_shares": 28600,
+      "total_views": 5600000,
+      "accounts": [
+        "OpenAI",
+        "elonmusk"
+      ],
+      "avg_likes": 30325.0,
+      "avg_comments": 2050.0,
+      "avg_engagement": 39525.0
+    },
+    "Instagram": {
+      "post_count": 3,
+      "total_likes": 471400,
+      "total_comments": 10100,
+      "total_shares": 0,
+      "total_views": 0,
+      "accounts": [
+        "natgeo",
+        "nasa"
+      ],
+      "avg_likes": 157133.3,
+      "avg_comments": 3366.7,
+      "avg_engagement": 160500.0
+    },
+    "Threads": {
+      "post_count": 4,
+      "total_likes": 70600,
+      "total_comments": 9060,
+      "total_shares": 0,
+      "total_views": 0,
+      "accounts": [
+        "mosseri",
+        "zuck"
+      ],
+      "avg_likes": 17650.0,
+      "avg_comments": 2265.0,
+      "avg_engagement": 19915.0
+    }
+  },
+  "account_summary": {
+    "X:elonmusk": {
+      "platform": "X",
+      "post_count": 2,
+      "total_likes": 83900,
+      "total_comments": 5500,
+      "total_shares": 15100,
+      "total_views": 3900000,
+      "top_post": {
+        "text": "Excited about the future of AI and space exploration! #AI #SpaceX #innovation",
+        "engagement": 57200,
+        "url": "https://x.com/elonmusk/status/x1"
+      },
+      "posting_days": [
+        "Tuesday",
+        "Monday"
+      ],
+      "avg_likes": 41950.0,
+      "avg_comments": 2750.0,
+      "avg_engagement": 52250.0,
+      "most_active_day": "Tuesday"
+    },
+    "X:OpenAI": {
+      "platform": "X",
+      "post_count": 2,
+      "total_likes": 37400,
+      "total_comments": 2700,
+      "total_shares": 13500,
+      "total_views": 1700000,
+      "top_post": {
+        "text": "GPT-5 research update: new milestones in reasoning and safety. Read the full paper. #AI #MachineLearning",
+        "engagement": 33300,
+        "url": "https://x.com/OpenAI/status/x3"
+      },
+      "posting_days": [
+        "Tuesday",
+        "Monday"
+      ],
+      "avg_likes": 18700.0,
+      "avg_comments": 1350.0,
+      "avg_engagement": 26800.0,
+      "most_active_day": "Tuesday"
+    },
+    "Instagram:natgeo": {
+      "platform": "Instagram",
+      "post_count": 2,
+      "total_likes": 230400,
+      "total_comments": 4700,
+      "total_shares": 0,
+      "total_views": 0,
+      "top_post": {
+        "text": "The Amazon rainforest at dawn \u2014 a reminder of what we're fighting to protect. \ud83c\udf3f\n#NatGeo #Amazon #ClimateChange #Wildlife...",
+        "engagement": 134800,
+        "url": "https://www.instagram.com/p/ig1/"
+      },
+      "posting_days": [
+        "Tuesday",
+        "Sunday"
+      ],
+      "avg_likes": 115200.0,
+      "avg_comments": 2350.0,
+      "avg_engagement": 117550.0,
+      "most_active_day": "Tuesday"
+    },
+    "Instagram:nasa": {
+      "platform": "Instagram",
+      "post_count": 1,
+      "total_likes": 241000,
+      "total_comments": 5400,
+      "total_shares": 0,
+      "total_views": 0,
+      "top_post": {
+        "text": "Webb telescope captures the birth of a new star 1,300 light-years away \ud83c\udf0c\n#NASA #JWST #Space #Astronomy #Science",
+        "engagement": 246400,
+        "url": "https://www.instagram.com/p/ig3/"
+      },
+      "posting_days": [
+        "Tuesday"
+      ],
+      "avg_likes": 241000.0,
+      "avg_comments": 5400.0,
+      "avg_engagement": 246400.0,
+      "most_active_day": "Tuesday"
+    },
+    "Threads:zuck": {
+      "platform": "Threads",
+      "post_count": 2,
+      "total_likes": 50100,
+      "total_comments": 6300,
+      "total_shares": 0,
+      "total_views": 0,
+      "top_post": {
+        "text": "Spent the weekend learning to surf. Still terrible at it but having fun. Work-life balance matters.",
+        "engagement": 33300,
+        "url": "https://www.threads.net/@zuck/post/th2"
+      },
+      "posting_days": [
+        "Tuesday",
+        "Sunday"
+      ],
+      "avg_likes": 25050.0,
+      "avg_comments": 3150.0,
+      "avg_engagement": 28200.0,
+      "most_active_day": "Tuesday"
+    },
+    "Threads:mosseri": {
+      "platform": "Threads",
+      "post_count": 2,
+      "total_likes": 20500,
+      "total_comments": 2760,
+      "total_shares": 0,
+      "total_views": 0,
+      "top_post": {
+        "text": "We're testing a new AI-powered feed that shows you content from people you don't follow yet but probably will love. #AI ...",
+        "engagement": 13900,
+        "url": "https://www.threads.net/@mosseri/post/th4"
+      },
+      "posting_days": [
+        "Tuesday",
+        "Monday"
+      ],
+      "avg_likes": 10250.0,
+      "avg_comments": 1380.0,
+      "avg_engagement": 11630.0,
+      "most_active_day": "Tuesday"
+    }
+  },
+  "top_hashtags": [
+    [
+      "AI",
+      5
+    ],
+    [
+      "NatGeo",
+      2
+    ],
+    [
+      "Wildlife",
+      2
+    ],
+    [
+      "Conservation",
+      2
+    ],
+    [
+      "SpaceX",
+      1
+    ],
+    [
+      "innovation",
+      1
+    ],
+    [
+      "Tesla",
+      1
+    ],
+    [
+      "EV",
+      1
+    ],
+    [
+      "CleanEnergy",
+      1
+    ],
+    [
+      "MachineLearning",
+      1
+    ],
+    [
+      "Safety",
+      1
+    ],
+    [
+      "Amazon",
+      1
+    ],
+    [
+      "ClimateChange",
+      1
+    ],
+    [
+      "SnowLeopard",
+      1
+    ],
+    [
+      "NASA",
+      1
+    ],
+    [
+      "JWST",
+      1
+    ],
+    [
+      "Space",
+      1
+    ],
+    [
+      "Astronomy",
+      1
+    ],
+    [
+      "Science",
+      1
+    ],
+    [
+      "OpenSource",
+      1
+    ]
+  ],
+  "trending_keywords": [
+    [
+      "safety",
+      3
+    ],
+    [
+      "space",
+      2
+    ],
+    [
+      "tesla",
+      2
+    ],
+    [
+      "research",
+      2
+    ],
+    [
+      "amazon",
+      2
+    ],
+    [
+      "what",
+      2
+    ],
+    [
+      "natgeo",
+      2
+    ],
+    [
+      "wildlife",
+      2
+    ],
+    [
+      "conservation",
+      2
+    ],
+    [
+      "llama",
+      2
+    ],
+    [
+      "open",
+      2
+    ],
+    [
+      "reels",
+      2
+    ],
+    [
+      "year",
+      2
+    ],
+    [
+      "creators",
+      2
+    ],
+    [
+      "excited",
+      1
+    ],
+    [
+      "about",
+      1
+    ],
+    [
+      "future",
+      1
+    ],
+    [
+      "exploration",
+      1
+    ],
+    [
+      "spacex",
+      1
+    ],
+    [
+      "innovation",
+      1
+    ]
+  ],
+  "sentiment": {
+    "positive": 8,
+    "neutral": 2,
+    "negative": 1,
+    "by_platform": {
+      "X": {
+        "avg_polarity": 0.267,
+        "tone": "positive"
+      },
+      "Instagram": {
+        "avg_polarity": 0.095,
+        "tone": "positive"
+      },
+      "Threads": {
+        "avg_polarity": 0.055,
+        "tone": "positive"
+      }
+    }
+  },
+  "posting_heatmap": {
+    "by_day": {
+      "Monday": 3,
+      "Tuesday": 6,
+      "Wednesday": 0,
+      "Thursday": 0,
+      "Friday": 0,
+      "Saturday": 0,
+      "Sunday": 2
+    },
+    "by_hour": {
+      "0": 0,
+      "1": 1,
+      "2": 0,
+      "3": 0,
+      "4": 0,
+      "5": 1,
+      "6": 0,
+      "7": 1,
+      "8": 0,
+      "9": 0,
+      "10": 1,
+      "11": 1,
+      "12": 1,
+      "13": 2,
+      "14": 0,
+      "15": 2,
+      "16": 0,
+      "17": 0,
+      "18": 0,
+      "19": 0,
+      "20": 0,
+      "21": 1,
+      "22": 0,
+      "23": 0
+    },
+    "best_day": "Tuesday",
+    "best_hour": 13
+  },
+  "cross_platform_themes": {
+    "ai": [
+      "X",
+      "Threads"
+    ]
+  },
+  "top_posts": [
+    {
+      "platform": "Instagram",
+      "account": "nasa",
+      "text": "Webb telescope captures the birth of a new star 1,300 light-years away \ud83c\udf0c\n#NASA #JWST #Space #Astronomy #Science",
+      "engagement": 246400,
+      "likes": 241000,
+      "comments": 5400,
+      "shares": 0,
+      "url": "https://www.instagram.com/p/ig3/"
+    },
+    {
+      "platform": "Instagram",
+      "account": "natgeo",
+      "text": "The Amazon rainforest at dawn \u2014 a reminder of what we're fighting to protect. \ud83c\udf3f\n#NatGeo #Amazon #ClimateChange #Wildlife #Conservation",
+      "engagement": 134800,
+      "likes": 132000,
+      "comments": 2800,
+      "shares": 0,
+      "url": "https://www.instagram.com/p/ig1/"
+    },
+    {
+      "platform": "Instagram",
+      "account": "natgeo",
+      "text": "Snow leopards: the ghost cats of the Himalayas. Critically endangered, rarely photographed.\n#SnowLeopard #Wildlife #Conservation #NatGeo",
+      "engagement": 100300,
+      "likes": 98400,
+      "comments": 1900,
+      "shares": 0,
+      "url": "https://www.instagram.com/p/ig2/"
+    },
+    {
+      "platform": "X",
+      "account": "elonmusk",
+      "text": "Excited about the future of AI and space exploration! #AI #SpaceX #innovation",
+      "engagement": 57200,
+      "likes": 45200,
+      "comments": 3100,
+      "shares": 8900,
+      "url": "https://x.com/elonmusk/status/x1"
+    },
+    {
+      "platform": "X",
+      "account": "elonmusk",
+      "text": "Tesla's new battery technology will change everything. #Tesla #EV #CleanEnergy",
+      "engagement": 47300,
+      "likes": 38700,
+      "comments": 2400,
+      "shares": 6200,
+      "url": "https://x.com/elonmusk/status/x2"
+    }
+  ]
+}

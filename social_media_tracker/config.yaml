@@ -1,0 +1,39 @@
+# Social Media Tracker Configuration
+# Fill in the accounts you want to track and your API credentials
+
+accounts:
+  x:  # Twitter/X handles (without @)
+    - elonmusk
+    - OpenAI
+  instagram:  # Instagram usernames
+    - natgeo
+    - nasa
+  threads:  # Threads usernames (usually same as Instagram)
+    - zuck
+    - mosseri
+
+api_keys:
+  x:
+    bearer_token: ""           # From developer.twitter.com
+    api_key: ""
+    api_secret: ""
+    access_token: ""
+    access_token_secret: ""
+
+  instagram:
+    username: ""               # Your IG login (used with instagrapi)
+    password: ""
+    # OR use Graph API (for Business accounts):
+    access_token: ""           # From developers.facebook.com
+    user_id: ""
+
+  threads:
+    access_token: ""           # From developers.facebook.com/docs/threads
+    # Threads API uses the same Meta developer platform as Instagram
+
+settings:
+  fetch_limit: 20              # Max posts to fetch per account
+  analysis_days: 7             # Days of history to analyze
+  output_dir: "reports"
+  save_raw_data: true
+  schedule_interval_minutes: 60  # 0 = run once, >0 = recurring

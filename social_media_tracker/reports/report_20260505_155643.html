@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Social Media Analysis Report</title>
+<style>
+  body { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif; background: #0f1117; color: #e0e0e0; margin: 0; padding: 24px; }
+  h1 { color: #7ee8fa; }
+  h2 { color: #f0b429; margin-top: 32px; border-bottom: 1px solid #333; padding-bottom: 8px; }
+  table { border-collapse: collapse; width: 100%; margin: 12px 0; }
+  th { background: #1e2230; color: #a78bfa; padding: 10px; text-align: left; }
+  td { padding: 8px 10px; border-bottom: 1px solid #2a2d3a; }
+  tr:hover { background: #1a1d2e; }
+  .badge { background: #2563eb; color: white; padding: 2px 8px; border-radius: 12px; font-size: 0.8em; }
+  .post-card { background: #1a1d2e; border: 1px solid #2a2d3a; border-radius: 8px; padding: 14px; margin: 8px 0; }
+  .post-card a { color: #7ee8fa; }
+  .tag { background: #164e63; color: #7dd3fc; padding: 4px 10px; border-radius: 16px; margin: 3px; display: inline-block; font-size: 0.85em; }
+  .kw { background: #14532d; color: #86efac; padding: 4px 10px; border-radius: 16px; margin: 3px; display: inline-block; font-size: 0.85em; }
+  .sentiment-bar { display: flex; height: 32px; border-radius: 6px; overflow: hidden; margin: 12px 0; }
+  .pos { background: #16a34a; color: white; display: flex; align-items: center; justify-content: center; font-size: 0.85em; }
+  .neu { background: #4b5563; color: white; display: flex; align-items: center; justify-content: center; font-size: 0.85em; }
+  .neg { background: #dc2626; color: white; display: flex; align-items: center; justify-content: center; font-size: 0.85em; }
+  .meta { color: #6b7280; font-size: 0.9em; }
+</style>
+</head>
+<body>
+<h1>Social Media Analysis Report</h1>
+<p class="meta">Generated: 2026-05-05T15:56:43.430008 &nbsp;|&nbsp; Total posts: 11</p>
+
+<h2>Platform Summary</h2>
+<table>
+  <tr><th>Platform</th><th>Posts</th><th>Avg Likes</th><th>Avg Comments</th><th>Avg Engagement</th><th>Accounts</th></tr>
+  
+            <tr>
+                <td>X</td><td>4</td>
+                <td>30325.0</td><td>2050.0</td>
+                <td>39525.0</td>
+                <td>OpenAI, elonmusk</td>
+            </tr>
+            <tr>
+                <td>Instagram</td><td>3</td>
+                <td>157133.3</td><td>3366.7</td>
+                <td>160500.0</td>
+                <td>natgeo, nasa</td>
+            </tr>
+            <tr>
+                <td>Threads</td><td>4</td>
+                <td>17650.0</td><td>2265.0</td>
+                <td>19915.0</td>
+                <td>mosseri, zuck</td>
+            </tr>
+</table>
+
+<h2>Sentiment Analysis</h2>
+
+            <div class="sentiment-bar">
+                <div class="pos" style="width:73%">73% Positive</div>
+                <div class="neu" style="width:18%">18% Neutral</div>
+                <div class="neg" style="width:9%">9% Negative</div>
+            </div>
+
+<h2>Posting Activity</h2>
+<p>Best day: <strong>Tuesday</strong> &nbsp;|&nbsp; Most active hour: <strong>13:00</strong></p>
+
+<h2>Top Hashtags</h2>
+<p><span class="tag">#AI (5)</span> <span class="tag">#NatGeo (2)</span> <span class="tag">#Wildlife (2)</span> <span class="tag">#Conservation (2)</span> <span class="tag">#SpaceX (1)</span> <span class="tag">#innovation (1)</span> <span class="tag">#Tesla (1)</span> <span class="tag">#EV (1)</span> <span class="tag">#CleanEnergy (1)</span> <span class="tag">#MachineLearning (1)</span> <span class="tag">#Safety (1)</span> <span class="tag">#Amazon (1)</span> <span class="tag">#ClimateChange (1)</span> <span class="tag">#SnowLeopard (1)</span> <span class="tag">#NASA (1)</span></p>
+
+<h2>Trending Keywords</h2>
+<p><span class="kw">safety (3)</span> <span class="kw">space (2)</span> <span class="kw">tesla (2)</span> <span class="kw">research (2)</span> <span class="kw">amazon (2)</span> <span class="kw">what (2)</span> <span class="kw">natgeo (2)</span> <span class="kw">wildlife (2)</span> <span class="kw">conservation (2)</span> <span class="kw">llama (2)</span> <span class="kw">open (2)</span> <span class="kw">reels (2)</span> <span class="kw">year (2)</span> <span class="kw">creators (2)</span> <span class="kw">excited (1)</span></p>
+
+<h2>Top Performing Posts</h2>
+
+            <div class="post-card">
+                <span class="badge">Instagram</span>
+                <strong>@nasa</strong> &mdash; Engagement: <strong>246400</strong><br>
+                <p>Webb telescope captures the birth of a new star 1,300 light-years away 🌌
+#NASA #JWST #Space #Astronomy #Science</p>
+                <a href="https://www.instagram.com/p/ig3/" target="_blank">View post</a>
+            </div>
+            <div class="post-card">
+                <span class="badge">Instagram</span>
+                <strong>@natgeo</strong> &mdash; Engagement: <strong>134800</strong><br>
+                <p>The Amazon rainforest at dawn — a reminder of what we're fighting to protect. 🌿
+#NatGeo #Amazon #ClimateChange #Wildlife #Conservation</p>
+                <a href="https://www.instagram.com/p/ig1/" target="_blank">View post</a>
+            </div>
+            <div class="post-card">
+                <span class="badge">Instagram</span>
+                <strong>@natgeo</strong> &mdash; Engagement: <strong>100300</strong><br>
+                <p>Snow leopards: the ghost cats of the Himalayas. Critically endangered, rarely photographed.
+#SnowLeopard #Wildlife #Conservation #NatGeo</p>
+                <a href="https://www.instagram.com/p/ig2/" target="_blank">View post</a>
+            </div>
+            <div class="post-card">
+                <span class="badge">X</span>
+                <strong>@elonmusk</strong> &mdash; Engagement: <strong>57200</strong><br>
+                <p>Excited about the future of AI and space exploration! #AI #SpaceX #innovation</p>
+                <a href="https://x.com/elonmusk/status/x1" target="_blank">View post</a>
+            </div>
+            <div class="post-card">
+                <span class="badge">X</span>
+                <strong>@elonmusk</strong> &mdash; Engagement: <strong>47300</strong><br>
+                <p>Tesla's new battery technology will change everything. #Tesla #EV #CleanEnergy</p>
+                <a href="https://x.com/elonmusk/status/x2" target="_blank">View post</a>
+            </div>
+
+</body>
+</html>

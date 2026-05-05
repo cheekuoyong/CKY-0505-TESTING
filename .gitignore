@@ -1,0 +1,10 @@
+.env
+*.pyc
+__pycache__/
+*.egg-info/
+.venv/
+venv/
+data/ig_session.json
+data/*.json
+reports/*.json
+reports/*.html

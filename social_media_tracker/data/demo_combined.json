@@ -1,0 +1,231 @@
+[
+  {
+    "platform": "X",
+    "account": "elonmusk",
+    "post_id": "x1",
+    "text": "Excited about the future of AI and space exploration! #AI #SpaceX #innovation",
+    "created_at": "2026-05-05T13:56:43.429204+00:00",
+    "likes": 45200,
+    "comments": 3100,
+    "shares": 8900,
+    "views": 2100000,
+    "engagement": 57200,
+    "engagement_rate": 2.72,
+    "url": "https://x.com/elonmusk/status/x1",
+    "media_type": "text",
+    "hashtags": [
+      "AI",
+      "SpaceX",
+      "innovation"
+    ],
+    "mentions": []
+  },
+  {
+    "platform": "X",
+    "account": "elonmusk",
+    "post_id": "x2",
+    "text": "Tesla's new battery technology will change everything. #Tesla #EV #CleanEnergy",
+    "created_at": "2026-05-04T21:56:43.429204+00:00",
+    "likes": 38700,
+    "comments": 2400,
+    "shares": 6200,
+    "views": 1800000,
+    "engagement": 47300,
+    "engagement_rate": 2.63,
+    "url": "https://x.com/elonmusk/status/x2",
+    "media_type": "text",
+    "hashtags": [
+      "Tesla",
+      "EV",
+      "CleanEnergy"
+    ],
+    "mentions": []
+  },
+  {
+    "platform": "X",
+    "account": "OpenAI",
+    "post_id": "x3",
+    "text": "GPT-5 research update: new milestones in reasoning and safety. Read the full paper. #AI #MachineLearning",
+    "created_at": "2026-05-05T10:56:43.429204+00:00",
+    "likes": 22100,
+    "comments": 1800,
+    "shares": 9400,
+    "views": 980000,
+    "engagement": 33300,
+    "engagement_rate": 3.4,
+    "url": "https://x.com/OpenAI/status/x3",
+    "media_type": "text",
+    "hashtags": [
+      "AI",
+      "MachineLearning"
+    ],
+    "mentions": []
+  },
+  {
+    "platform": "X",
+    "account": "OpenAI",
+    "post_id": "x4",
+    "text": "Safety and helpfulness go together. Our latest research demonstrates how RLHF improves both. #AI #Safety",
+    "created_at": "2026-05-04T15:56:43.429204+00:00",
+    "likes": 15300,
+    "comments": 900,
+    "shares": 4100,
+    "views": 720000,
+    "engagement": 20300,
+    "engagement_rate": 2.82,
+    "url": "https://x.com/OpenAI/status/x4",
+    "media_type": "text",
+    "hashtags": [
+      "AI",
+      "Safety"
+    ],
+    "mentions": []
+  },
+  {
+    "platform": "Instagram",
+    "account": "natgeo",
+    "post_id": "ig1",
+    "text": "The Amazon rainforest at dawn — a reminder of what we're fighting to protect. 🌿\n#NatGeo #Amazon #ClimateChange #Wildlife #Conservation",
+    "created_at": "2026-05-05T07:56:43.429204+00:00",
+    "likes": 132000,
+    "comments": 2800,
+    "shares": 0,
+    "views": 0,
+    "engagement": 134800,
+    "engagement_rate": 0.0,
+    "url": "https://www.instagram.com/p/ig1/",
+    "media_type": "image",
+    "hashtags": [
+      "NatGeo",
+      "Amazon",
+      "ClimateChange",
+      "Wildlife",
+      "Conservation"
+    ],
+    "mentions": []
+  },
+  {
+    "platform": "Instagram",
+    "account": "natgeo",
+    "post_id": "ig2",
+    "text": "Snow leopards: the ghost cats of the Himalayas. Critically endangered, rarely photographed.\n#SnowLeopard #Wildlife #Conservation #NatGeo",
+    "created_at": "2026-05-03T15:56:43.429204+00:00",
+    "likes": 98400,
+    "comments": 1900,
+    "shares": 0,
+    "views": 0,
+    "engagement": 100300,
+    "engagement_rate": 0.0,
+    "url": "https://www.instagram.com/p/ig2/",
+    "media_type": "image",
+    "hashtags": [
+      "SnowLeopard",
+      "Wildlife",
+      "Conservation",
+      "NatGeo"
+    ],
+    "mentions": []
+  },
+  {
+    "platform": "Instagram",
+    "account": "nasa",
+    "post_id": "ig3",
+    "text": "Webb telescope captures the birth of a new star 1,300 light-years away 🌌\n#NASA #JWST #Space #Astronomy #Science",
+    "created_at": "2026-05-05T01:56:43.429204+00:00",
+    "likes": 241000,
+    "comments": 5400,
+    "shares": 0,
+    "views": 0,
+    "engagement": 246400,
+    "engagement_rate": 0.0,
+    "url": "https://www.instagram.com/p/ig3/",
+    "media_type": "image",
+    "hashtags": [
+      "NASA",
+      "JWST",
+      "Space",
+      "Astronomy",
+      "Science"
+    ],
+    "mentions": []
+  },
+  {
+    "platform": "Threads",
+    "account": "zuck",
+    "post_id": "th1",
+    "text": "Llama 4 is now open source. We believe open AI is better for the world. What do you want to build with it? #AI #OpenSource #Llama",
+    "created_at": "2026-05-05T12:56:43.429204+00:00",
+    "likes": 18900,
+    "comments": 4200,
+    "shares": 0,
+    "views": 0,
+    "engagement": 23100,
+    "engagement_rate": 0.0,
+    "url": "https://www.threads.net/@zuck/post/th1",
+    "media_type": "text",
+    "hashtags": [
+      "AI",
+      "OpenSource",
+      "Llama"
+    ],
+    "mentions": []
+  },
+  {
+    "platform": "Threads",
+    "account": "zuck",
+    "post_id": "th2",
+    "text": "Spent the weekend learning to surf. Still terrible at it but having fun. Work-life balance matters.",
+    "created_at": "2026-05-03T11:56:43.429204+00:00",
+    "likes": 31200,
+    "comments": 2100,
+    "shares": 0,
+    "views": 0,
+    "engagement": 33300,
+    "engagement_rate": 0.0,
+    "url": "https://www.threads.net/@zuck/post/th2",
+    "media_type": "text",
+    "hashtags": [],
+    "mentions": []
+  },
+  {
+    "platform": "Threads",
+    "account": "mosseri",
+    "post_id": "th3",
+    "text": "Reels engagement is up 30% year over year. Creators are finding their audiences. #Instagram #Reels #Creators",
+    "created_at": "2026-05-05T05:56:43.429204+00:00",
+    "likes": 8400,
+    "comments": 960,
+    "shares": 0,
+    "views": 0,
+    "engagement": 9360,
+    "engagement_rate": 0.0,
+    "url": "https://www.threads.net/@mosseri/post/th3",
+    "media_type": "text",
+    "hashtags": [
+      "Instagram",
+      "Reels",
+      "Creators"
+    ],
+    "mentions": []
+  },
+  {
+    "platform": "Threads",
+    "account": "mosseri",
+    "post_id": "th4",
+    "text": "We're testing a new AI-powered feed that shows you content from people you don't follow yet but probably will love. #AI #Discovery",
+    "created_at": "2026-05-04T13:56:43.429204+00:00",
+    "likes": 12100,
+    "comments": 1800,
+    "shares": 0,
+    "views": 0,
+    "engagement": 13900,
+    "engagement_rate": 0.0,
+    "url": "https://www.threads.net/@mosseri/post/th4",
+    "media_type": "text",
+    "hashtags": [
+      "AI",
+      "Discovery"
+    ],
+    "mentions": []
+  }
+]
