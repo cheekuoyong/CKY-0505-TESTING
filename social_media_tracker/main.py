@@ -165,12 +165,12 @@ def run_analysis(config: dict, args):
             return
 
         stock_reporter = StockReporter(output_dir=output_dir)
-        stock_reporter.print_screening(signals)
+        stock_reporter.print_screening(signals, posts=posts)
 
         json_path = stock_reporter.save_json(signals)
         print(f"\nJSON report: {json_path}")
         if not args.no_html:
-            html_path = stock_reporter.save_html(signals)
+            html_path = stock_reporter.save_html(signals, posts=posts)
             print(f"HTML report: {html_path}")
         return
 

@@ -1,0 +1,230 @@
+[
+  {
+    "ticker": "NVDA",
+    "company_name": "NVIDIA Corp.",
+    "sector": "Technology",
+    "industry": "Semiconductors",
+    "bull_score": 59.2,
+    "signal": "BULLISH",
+    "mention_count": 5,
+    "platforms": [
+      "Instagram",
+      "Threads",
+      "X"
+    ],
+    "mentioned_by": {
+      "X": [
+        "chamath",
+        "elonmusk"
+      ],
+      "Instagram": [
+        "stockmarketmoolah",
+        "therealinvestorguy"
+      ],
+      "Threads": [
+        "chamath_threads"
+      ]
+    },
+    "sentiment": "bullish",
+    "sentiment_score": 0.205,
+    "avg_engagement": 33500.0,
+    "signals": [
+      "High mention volume (5 posts)",
+      "Positive social sentiment",
+      "High avg engagement (33,500)",
+      "Mentioned on 3 platforms: Instagram, Threads, X"
+    ],
+    "warnings": [
+      "Could not fetch price data"
+    ],
+    "price": {}
+  },
+  {
+    "ticker": "AMD",
+    "company_name": "Advanced Micro Devices",
+    "sector": "Technology",
+    "industry": "Semiconductors",
+    "bull_score": 55.0,
+    "signal": "BULLISH",
+    "mention_count": 3,
+    "platforms": [
+      "Instagram",
+      "Threads",
+      "X"
+    ],
+    "mentioned_by": {
+      "X": [
+        "unusual_whales"
+      ],
+      "Instagram": [
+        "stockmarketmoolah"
+      ],
+      "Threads": [
+        "chamath_threads"
+      ]
+    },
+    "sentiment": "bullish",
+    "sentiment_score": 0.267,
+    "avg_engagement": 18666.7,
+    "signals": [
+      "Positive social sentiment",
+      "High avg engagement (18,666)",
+      "Mentioned on 3 platforms: Instagram, Threads, X"
+    ],
+    "warnings": [
+      "Could not fetch price data"
+    ],
+    "price": {}
+  },
+  {
+    "ticker": "COIN",
+    "company_name": "Coinbase Global",
+    "sector": "Financial Services",
+    "industry": "Capital Markets",
+    "bull_score": 41.3,
+    "signal": "WATCH",
+    "mention_count": 1,
+    "platforms": [
+      "X"
+    ],
+    "mentioned_by": {
+      "X": [
+        "jimcramer"
+      ]
+    },
+    "sentiment": "bullish",
+    "sentiment_score": 1.0,
+    "avg_engagement": 9100.0,
+    "signals": [
+      "Positive social sentiment"
+    ],
+    "warnings": [
+      "Could not fetch price data"
+    ],
+    "price": {}
+  },
+  {
+    "ticker": "TSLA",
+    "company_name": "Tesla Inc.",
+    "sector": "Consumer Cyclical",
+    "industry": "Auto Manufacturers",
+    "bull_score": 40.8,
+    "signal": "WATCH",
+    "mention_count": 3,
+    "platforms": [
+      "Threads",
+      "X"
+    ],
+    "mentioned_by": {
+      "X": [
+        "chamath",
+        "elonmusk"
+      ],
+      "Threads": [
+        "finance_guru"
+      ]
+    },
+    "sentiment": "neutral",
+    "sentiment_score": 0.142,
+    "avg_engagement": 32760.0,
+    "signals": [
+      "High avg engagement (32,760)",
+      "Mentioned on 2 platforms: Threads, X"
+    ],
+    "warnings": [
+      "Could not fetch price data"
+    ],
+    "price": {}
+  },
+  {
+    "ticker": "PLTR",
+    "company_name": "Palantir Technologies",
+    "sector": "Technology",
+    "industry": "Software \u2013 Application",
+    "bull_score": 37.5,
+    "signal": "WATCH",
+    "mention_count": 2,
+    "platforms": [
+      "Instagram",
+      "X"
+    ],
+    "mentioned_by": {
+      "X": [
+        "unusual_whales"
+      ],
+      "Instagram": [
+        "stockmarketmoolah"
+      ]
+    },
+    "sentiment": "neutral",
+    "sentiment_score": 0.144,
+    "avg_engagement": 16895.0,
+    "signals": [
+      "High avg engagement (16,895)",
+      "Mentioned on 2 platforms: Instagram, X"
+    ],
+    "warnings": [
+      "Could not fetch price data"
+    ],
+    "price": {}
+  },
+  {
+    "ticker": "HOOD",
+    "company_name": "Robinhood Markets",
+    "sector": "Financial Services",
+    "industry": "Capital Markets",
+    "bull_score": 37.3,
+    "signal": "WATCH",
+    "mention_count": 2,
+    "platforms": [
+      "Threads",
+      "X"
+    ],
+    "mentioned_by": {
+      "X": [
+        "wallstreetbets"
+      ],
+      "Threads": [
+        "retail_investor"
+      ]
+    },
+    "sentiment": "neutral",
+    "sentiment_score": 0.108,
+    "avg_engagement": 14110.0,
+    "signals": [
+      "High avg engagement (14,110)",
+      "Mentioned on 2 platforms: Threads, X"
+    ],
+    "warnings": [
+      "Could not fetch price data"
+    ],
+    "price": {}
+  },
+  {
+    "ticker": "GME",
+    "company_name": "GameStop Corp.",
+    "sector": "Consumer Cyclical",
+    "industry": "Specialty Retail",
+    "bull_score": 31.1,
+    "signal": "WEAK",
+    "mention_count": 1,
+    "platforms": [
+      "X"
+    ],
+    "mentioned_by": {
+      "X": [
+        "wallstreetbets"
+      ]
+    },
+    "sentiment": "neutral",
+    "sentiment_score": 0.144,
+    "avg_engagement": 32100.0,
+    "signals": [
+      "High avg engagement (32,100)"
+    ],
+    "warnings": [
+      "Could not fetch price data"
+    ],
+    "price": {}
+  }
+]

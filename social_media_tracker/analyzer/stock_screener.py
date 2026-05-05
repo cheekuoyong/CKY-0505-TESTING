@@ -13,9 +13,10 @@ Bull Score (0–100) weights:
 """
 
 from __future__ import annotations
+import math
 from collections import defaultdict
 from dataclasses import dataclass, field
-from datetime import datetime, timezone, timedelta
+from datetime import datetime, timezone
 from typing import Optional
 
 from trackers.base_tracker import Post
@@ -25,8 +26,13 @@ from trackers.ticker_extractor import extract_all_tickers
 @dataclass
 class TickerSignal:
     ticker: str
+    company_name: str = ""
+    sector: str = ""
+    industry: str = ""
     mention_count: int = 0
     platforms: set = field(default_factory=set)
+    # Which accounts mentioned this ticker
+    mentioned_by: dict = field(default_factory=dict)   # {platform: [accounts]}
     total_engagement: int = 0
     avg_engagement: float = 0.0
     sentiment_score: float = 0.0      # -1.0 to 1.0
@@ -34,7 +40,7 @@ class TickerSignal:
     posts: list = field(default_factory=list)
     price: dict = field(default_factory=dict)
     bull_score: float = 0.0
-    signals: list[str] = field(default_factory=list)  # human-readable signal reasons
+    signals: list[str] = field(default_factory=list)
     warnings: list[str] = field(default_factory=list)
 
 
@@ -54,12 +60,27 @@ class StockScreener:
             sig = self._build_signal(ticker, posts)
             signals[ticker] = sig
 
+        # Enrich with company metadata
+        from utils.company_meta import get_meta
+        for ticker, sig in signals.items():
+            name, sector, industry = get_meta(ticker)
+            sig.company_name = name
+            sig.sector = sector
+            sig.industry = industry
+
         # Optionally enrich with price data
         if self.fetch_prices:
             from utils.price_fetcher import fetch_multiple
             price_data = fetch_multiple(list(signals.keys()), self.price_days)
             for ticker, sig in signals.items():
                 sig.price = price_data.get(ticker, {})
+                # If yfinance returned name/sector, prefer those
+                pd = sig.price
+                if pd.get("company_name") and sig.company_name == ticker:
+                    sig.company_name = pd["company_name"]
+                if pd.get("sector") and sig.sector == "Unknown":
+                    sig.sector = pd["sector"]
+                    sig.industry = pd.get("industry", sig.industry)
 
         # Score each ticker
         for sig in signals.values():
@@ -76,6 +97,12 @@ class StockScreener:
         sig.platforms = {p.platform for p in posts}
         sig.total_engagement = sum(p.engagement for p in posts)
         sig.avg_engagement = sig.total_engagement / len(posts) if posts else 0
+
+        # Track which accounts mentioned this ticker
+        by_platform: dict[str, set] = defaultdict(set)
+        for p in posts:
+            by_platform[p.platform].add(p.account)
+        sig.mentioned_by = {plat: sorted(accts) for plat, accts in by_platform.items()}
 
         # Sentiment via textblob
         try:
@@ -103,7 +130,6 @@ class StockScreener:
         warnings = []
 
         # 1. Mention count (25 pts) — log scale
-        import math
         mention_pts = min(25, math.log1p(sig.mention_count) / math.log1p(20) * 25)
         score += mention_pts
         if sig.mention_count >= 5:
@@ -126,13 +152,12 @@ class StockScreener:
 
         # 4. Cross-platform consensus (10 pts)
         n_platforms = len(sig.platforms)
-        platform_pts = {1: 3, 2: 7, 3: 10}.get(n_platforms, 10)
-        score += platform_pts
+        score += {1: 3, 2: 7, 3: 10}.get(n_platforms, 10)
         if n_platforms > 1:
-            signals.append(f"Mentioned on {n_platforms} platforms: {', '.join(sig.platforms)}")
+            signals.append(f"Mentioned on {n_platforms} platforms: {', '.join(sorted(sig.platforms))}")
 
         price = sig.price
-        if price and "error" not in price:
+        if price and "error" not in price and price.get("current_price"):
             # 5. Price momentum (15 pts)
             w1 = price.get("change_1w_pct", 0)
             m1 = price.get("change_1m_pct", 0)
@@ -174,14 +199,24 @@ class StockScreener:
                     score += 3
                     signals.append(f"RSI {rsi} — oversold, possible reversal")
 
-            # Above MA20 = trend is up
             if price.get("above_ma20"):
                 signals.append("Trading above 20-day MA")
         else:
-            # No price data (private co, crypto not found, etc.)
-            if price.get("error"):
+            if price.get("error") or not price.get("current_price"):
                 warnings.append("Could not fetch price data")
 
         sig.bull_score = round(min(score, 100), 1)
         sig.signals = signals
         sig.warnings = warnings
+
+
+def group_by_sector(signals: list[TickerSignal]) -> dict[str, list[TickerSignal]]:
+    """Group a list of TickerSignals by sector, sorted by avg bull score."""
+    groups: dict[str, list[TickerSignal]] = defaultdict(list)
+    for sig in signals:
+        groups[sig.sector or "Unknown"].append(sig)
+    # Sort tickers within each sector by bull score
+    for sector in groups:
+        groups[sector].sort(key=lambda s: s.bull_score, reverse=True)
+    # Sort sectors by their highest bull score
+    return dict(sorted(groups.items(), key=lambda kv: kv[1][0].bull_score, reverse=True))

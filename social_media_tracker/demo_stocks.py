@@ -158,10 +158,10 @@ def main():
         return
 
     reporter = StockReporter(output_dir="reports")
-    reporter.print_screening(signals)
+    reporter.print_screening(signals, posts=posts)
 
     json_path = reporter.save_json(signals)
-    html_path = reporter.save_html(signals)
+    html_path = reporter.save_html(signals, posts=posts)
     print(f"JSON: {json_path}")
     print(f"HTML: {html_path}")
     print("\nOpen the HTML report in your browser for the full dashboard.")

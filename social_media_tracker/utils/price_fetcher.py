@@ -52,8 +52,22 @@ def fetch_price_data(ticker: str, period_days: int = 30) -> dict:
                 "volume": int(row["Volume"]),
             })
 
+        # Company metadata from yfinance
+        try:
+            info = tk.info
+            company_name = info.get("longName") or info.get("shortName") or ticker
+            sector = info.get("sector") or ""
+            industry = info.get("industry") or ""
+            market_cap = info.get("marketCap")
+        except Exception:
+            company_name, sector, industry, market_cap = ticker, "", "", None
+
         return {
             "ticker": ticker,
+            "company_name": company_name,
+            "sector": sector,
+            "industry": industry,
+            "market_cap": market_cap,
             "current_price": round(current, 4),
             "change_1d_pct": round((current - prev) / prev * 100, 2),
             "change_1w_pct": round((current - week_ago) / week_ago * 100, 2),
